@@ -1,16 +1,63 @@
-## Hi there 👋
+<h1 align="center">Hi 👋, I'm Isha Shaha</h1>
 
-<!--
-**Isha-2325/Isha-2325** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<h3 align="center">
+Aspiring Software Engineer | Python Developer | Backend Developer | AI & Cloud Enthusiast
+</h3>
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 👩‍💻 About Me
+
+🎓 Final Year Computer Engineering Student at SPPU
+
+💻 Passionate about Software Development, Backend Engineering and Machine Learning
+
+🌱 Currently learning
+
+- Data Structures & Algorithms
+- System Design
+- AWS Cloud
+- Backend Development
+
+🔐 Interested in
+
+- Software Engineering
+- Python Development
+- Artificial Intelligence
+- Cloud Computing
+- Cybersecurity
+
+📫 Reach me
+
+Email: **ishashaha23@gmail.com**
+
+LinkedIn:
+linkedin.com/in/isha-shaha-345a04303
+
+---
+
+## 🚀 Tech Stack
+
+### Languages
+
+Python • Java • C++ • SQL • HTML • CSS • JavaScript
+
+### Backend
+
+Flask • SQLAlchemy • REST APIs
+
+### Databases
+
+MySQL • SQLite • Oracle SQL
+
+### ML
+
+Scikit-learn • Pandas • NumPy • Matplotlib
+
+### Cloud
+
+AWS • EC2 • IAM • S3
+
+### Tools
+
+Git • GitHub • VS Code • Jupyter Notebook
